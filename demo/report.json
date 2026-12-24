@@ -1,0 +1,62 @@
+{
+  "setup": "low-end",
+  "voice model": "ZipVoice",
+  "picture model": "EdTalk",
+  "computer": "Linux · no NVIDIA card · 8 GB memory",
+  "video seconds": 17.9,
+  "minutes to make": 8.3,
+  "loudness (LUFS)": -14.6,
+  "lines": [
+    {
+      "text": "Hi! This isn't really me.",
+      "spoken as": "Hi! This isn't really me.",
+      "heard": "Hi, this isn't really me.",
+      "takes": 1,
+      "not sure about": [],
+      "voice match": 0.58
+    },
+    {
+      "text": "I never recorded this video.",
+      "spoken as": "I never recorded this video.",
+      "heard": "I never recorded this video.",
+      "takes": 1,
+      "not sure about": [],
+      "voice match": 0.61
+    },
+    {
+      "text": "Someone uploaded a short clip, typed a few lines, and pressed one button.",
+      "spoken as": "Someone uploaded a short clip, typed a few lines, and pressed one button.",
+      "heard": "Someone uploaded a short clip, typed a few lines, and pressed one button.",
+      "takes": 1,
+      "not sure about": [],
+      "voice match": 0.78
+    },
+    {
+      "text": "My voice was copied by a small model, on a computer with no graphics card.",
+      "spoken as": "My voice was copied by a small model, on a computer with no graphics card.",
+      "heard": "My voice was copied by a small model on a computer with no graphics card.",
+      "takes": 1,
+      "not sure about": [],
+      "voice match": 0.77
+    },
+    {
+      "text": "Then every word was checked, and anything that came out wrong was recorded again.",
+      "spoken as": "Then every word was checked, and anything that came out wrong was recorded again.",
+      "heard": "then every word was checked, and anything that came out wrong was recorded again.",
+      "takes": 1,
+      "not sure about": [],
+      "voice match": 0.75
+    },
+    {
+      "text": "So, be honest. Did you notice?",
+      "spoken as": "So, be honest. Did you notice?",
+      "heard": "So be honest, did you notice?",
+      "takes": 1,
+      "not sure about": [],
+      "voice match": 0.7
+    }
+  ],
+  "words": 58,
+  "words not confirmed": 0,
+  "retakes": 0
+}
