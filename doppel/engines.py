@@ -22,8 +22,10 @@ COMFY = "25c0ed2844592eb4cf4a49513dd3822c0d4991e5"
 COMFY_GGUF = "6ea2651e7df66d7585f6ffee804b20e92fb38b8a"
 LTX_MLX = "cfdb10dcae50a1eb444c1412bb059a9c823c24ae"
 TORCH = ["torch==2.9.1", "torchvision==0.24.1", "torchaudio==2.9.1"]
-CUDA = "--torch-backend=cu128"  # one build for every card from the RTX 20 series and Colab's T4 up to the RTX 50 series
 WINDOWS = os.name == "nt"
+# The CUDA 12.8 build runs on every card from the RTX 20 series and Colab's T4 up to the RTX 50 series. On Linux it's
+# what the normal package index gives for this version. On Windows that index only has the build without CUDA.
+CUDA = ["--torch-backend=cu128"] if WINDOWS else []
 
 
 def uv() -> list:
@@ -54,7 +56,7 @@ def last_line(name: str) -> str:
 
 
 def _stamp(kind: str) -> str:
-    return " ".join([kind, COMFY[:9], COMFY_GGUF[:9], LTX_MLX[:9], *TORCH, CUDA])
+    return " ".join([kind, COMFY[:9], COMFY_GGUF[:9], LTX_MLX[:9], *TORCH, *CUDA])
 
 
 def installed(kind: str) -> bool:
@@ -118,7 +120,7 @@ def install(kind: str, tell) -> None:
     else:
         tell("Installing Qwen3-TTS (a few minutes, only once)", 0.05)
         _env("qwen")
-        _run("qwen", *uv(), "pip", "install", "--python", python("qwen"), CUDA, TORCH[0], TORCH[2], "qwen-tts==0.1.1")
+        _run("qwen", *uv(), "pip", "install", "--python", python("qwen"), *CUDA, TORCH[0], TORCH[2], "qwen-tts==0.1.1")
         tell("Installing ComfyUI, which runs LTX 2.3 (a few minutes, only once)", 0.45)
         app = ENGINES / "comfy" / "ComfyUI"
         (ENGINES / "comfy").mkdir(exist_ok=True)
@@ -132,7 +134,7 @@ def install(kind: str, tell) -> None:
             "install",
             "--python",
             python("comfy"),
-            CUDA,
+            *CUDA,
             *TORCH,
             "-r",
             app / "requirements.txt",

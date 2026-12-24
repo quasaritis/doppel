@@ -76,8 +76,9 @@ The person isn't real. She is a free 3D character, because a demo shouldn't clon
 
 **What has and hasn't been tested**
 
-- Low-end setup: run from upload to finished video, in a real browser.
-- Exact models: the LTX workflow was accepted by a real copy of ComfyUI, and the Mac and Qwen3-TTS commands were checked against the real tools. A full video on a graphics card **hasn't been made with this repo yet**. If something breaks there, please [open an issue](https://github.com/quasaritis/doppel/issues) with the message you see.
+- **Low-end setup:** tested from a fresh download to a finished video, on Linux and in a real browser.
+- **Exact models:** the app's own installer, Qwen3-TTS, ComfyUI and the whole LTX 2.3 workflow ran from start to finish, but with tiny stand-in weights, because the test computer had no graphics card. [`tests/dry_run`](tests/dry_run/run.py) repeats that with one command.
+- **Not tested yet:** a video with the real LTX 2.3 weights, the Colab page, Windows and Mac. If something breaks there, please [open an issue](https://github.com/quasaritis/doppel/issues) with the message you see.
 
 ## Let an AI assistant do it
 

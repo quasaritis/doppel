@@ -66,6 +66,8 @@ Don't say it's done until you have looked:
 
 Tests: `uv run --group dev pytest -q`. They need no models and no graphics card.
 
+After a change to `engines.py`, the LTX workflow or the Qwen worker, also run `.venv/bin/python tests/dry_run/run.py /an/empty/folder`. It installs the real engines there and sends two lines through Qwen3-TTS and LTX 2.3 with tiny stand-in weights. It works without a graphics card. The result is noise; what counts is the last line, `Everything fits together.`
+
 ## 6. Rules when changing the code
 
 - Keep the permission tick, the safety check on the clip, and the "AI clone" tag. Don't add a way to switch them off.
