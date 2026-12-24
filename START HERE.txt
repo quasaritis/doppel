@@ -1,0 +1,24 @@
+DOPPEL - START HERE
+
+You need: a 15 to 30 second video of yourself talking to the camera, and a script.
+
+
+WINDOWS
+  1. Unzip this folder somewhere with 5 GB free. Not on C: if C: is full. Don't run it from inside the zip.
+  2. Double-click  start.bat
+     If Windows says "Windows protected your PC": click More info, then Run anyway.
+  3. The first start installs what it needs. Wait until the page opens in your browser.
+  4. On the page:  1. upload your video   2. paste your script   3. tick the box   then press "Make my clone".
+  5. The first video also downloads the small models (1 GB). After that it's ready much faster.
+     Your videos are saved in the folder  my-videos
+
+MAC
+  Open Terminal in this folder and run:   ./start.sh
+  Then follow steps 4 and 5.
+
+NO GOOD COMPUTER, OR YOU WANT THE EXACT MODELS FROM THE VIDEO
+  Use the free Google Colab page. It works from a phone too. Steps are in README.md under "Route A".
+
+
+Keep the black window open while you use it. Close it to stop.
+To remove everything, delete this folder. Nothing is installed anywhere else.
