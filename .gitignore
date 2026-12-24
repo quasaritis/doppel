@@ -1,0 +1,11 @@
+.venv/
+tools/
+models/
+engines/
+my-videos/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.gradio/
+*.log

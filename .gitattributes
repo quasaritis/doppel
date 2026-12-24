@@ -1,0 +1,11 @@
+*.bat text eol=crlf
+*.sh text eol=lf
+*.py text eol=lf
+*.txt text
+"START HERE.txt" text eol=crlf
+*.ttf binary
+*.mp4 binary
+*.wav binary
+*.gif binary
+*.png binary
+*.jpg binary
